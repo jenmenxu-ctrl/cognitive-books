@@ -521,7 +521,7 @@
       const curSeg = total ? Math.min(tts.index + 1, total) : 0;
       if (statusEl) {
         if (tts.loading) statusEl.textContent = "豆包原声 · 缓冲音频中...";
-        else if (tts.playing) statusEl.textContent = total ? `豆包原声 · 第 ${curSeg}/${total} 段 · 支持锁屏/切微信后台朗读` : "豆包原声 · 后台持续朗读中";
+        else if (tts.playing) statusEl.textContent = total ? `豆包原声 · 第 ${curSeg}/${total} 段 · 后台不断流` : "豆包原声 · 后台持续朗读中";
         else statusEl.textContent = "豆包原声 · 已暂停";
       }
       updateFullProgressUi();
