@@ -898,26 +898,28 @@
   function ttsBarHtml(barId) {
     return `
       <div class="tts-player-bar" id="${barId}" hidden>
-        <div class="tts-controls-group">
-          <button class="tts-ctrl-btn primary" data-tts-play type="button">暂停</button>
-          <button class="tts-ctrl-btn" data-tts-prev type="button">-15秒</button>
-          <button class="tts-ctrl-btn" data-tts-next type="button">+15秒</button>
-          <button class="tts-ctrl-btn" data-tts-stop type="button">停止</button>
-          <span class="tts-status-text" data-tts-status>准备就绪</span>
+        <div class="tts-top-row">
+          <div class="tts-controls-group">
+            <button class="tts-ctrl-btn primary" data-tts-play type="button">暂停</button>
+            <button class="tts-ctrl-btn" data-tts-prev type="button">-15秒</button>
+            <button class="tts-ctrl-btn" data-tts-next type="button">+15秒</button>
+            <button class="tts-ctrl-btn" data-tts-stop type="button">停止</button>
+          </div>
+          <div class="tts-controls-group">
+            <select class="tts-select" data-tts-voice aria-label="选择朗读音色">
+              <option value="doubao">豆包原声 · 1:1实录克隆</option>
+              ${isLocalHost ? `<option value="qwen">千问风男声 · 1.7B本地</option><option value="edge_fast">极速女声 · Edge在线</option>` : ""}
+            </select>
+            <select class="tts-select" data-tts-rate aria-label="选择语速">
+              <option value="0.9">0.9x</option>
+              <option value="1">1.0x 豆包原速</option>
+              <option value="1.15">1.15x</option>
+              <option value="1.3">1.3x</option>
+              <option value="1.5">1.5x</option>
+            </select>
+          </div>
         </div>
-        <div class="tts-controls-group">
-          <select class="tts-select" data-tts-voice aria-label="选择朗读音色">
-            <option value="doubao">豆包原声 · 1:1实录克隆</option>
-            ${isLocalHost ? `<option value="qwen">千问风男声 · 1.7B本地</option><option value="edge_fast">极速女声 · Edge在线</option>` : ""}
-          </select>
-          <select class="tts-select" data-tts-rate aria-label="选择语速">
-            <option value="0.9">0.9x</option>
-            <option value="1">1.0x 豆包原速</option>
-            <option value="1.15">1.15x</option>
-            <option value="1.3">1.3x</option>
-            <option value="1.5">1.5x</option>
-          </select>
-        </div>
+        <div class="tts-status-text" data-tts-status>准备就绪</div>
         <div class="tts-scrubber-row" data-tts-scrubber-row hidden>
           <input class="tts-range" data-tts-range type="range" min="0" max="100" value="0" />
           <span class="tts-time" data-tts-time>00:00 / 00:00</span>
