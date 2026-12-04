@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04T15:43:57.665000",
-  "ready_count": 36,
+  "updated_at": "2026-12-04T15:54:27.368919",
+  "ready_count": 38,
   "total_count": 40,
   "books": {
     "C01": {
@@ -218,6 +218,18 @@
       "json": "./audio/L36.json",
       "duration_sec": 896.04,
       "size_bytes": 5376476
+    },
+    "L37": {
+      "mp3": "./audio/L37.mp3",
+      "json": "./audio/L37.json",
+      "duration_sec": 892.3,
+      "size_bytes": 5354012
+    },
+    "L38": {
+      "mp3": "./audio/L38.mp3",
+      "json": "./audio/L38.json",
+      "duration_sec": 880.3,
+      "size_bytes": 5282012
     }
   }
 }
