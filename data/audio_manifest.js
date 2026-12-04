@@ -1,0 +1,1 @@
+window.AUDIO_MANIFEST = {"updated_at": "2026-12-04T12:19:26.018345", "ready_count": 2, "total_count": 40, "books": {"C01": {"mp3": "./audio/C01.mp3", "json": "./audio/C01.json", "duration_sec": 1096.56, "size_bytes": 6579596}, "C02": {"mp3": "./audio/C02.mp3", "json": "./audio/C02.json", "duration_sec": 1306.32, "size_bytes": 7838156}}};

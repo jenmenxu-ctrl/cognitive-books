@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="40本认知神书" />
+  <meta name="theme-color" content="#F6F3EC" />
+  <title>40 本认知神书 · 大白话读书与内化馆</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="apple-touch-icon" href="./assets/icon-192.png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="reading-progress" id="readingProgress"></div>
+
+  <div class="app-shell">
+    <aside class="rail" id="sidebarRail" aria-label="图书馆导航">
+      <div>
+        <div class="brand-kicker">40-BOOK COGNITIVE LIBRARY</div>
+        <h1 class="brand-title">40 本认知神书<br>大白话读书与内化馆</h1>
+        <p class="brand-sub">每本 5 大论点 × 3 个具体例子 · 拒绝学术废话，读完立刻能用</p>
+
+        <nav class="nav-list" id="mainNav">
+          <button class="nav-btn active" data-view="shelf">
+            <span>全部 40 本书架</span>
+            <span class="nav-badge" id="badgeShelf">40</span>
+          </button>
+          <button class="nav-btn" data-view="reader">
+            <span>沉浸式精讲阅读</span>
+            <span class="nav-badge" id="badgeReader">16+</span>
+          </button>
+          <button class="nav-btn" data-view="upgrades">
+            <span>大脑程序升级总表</span>
+            <span class="nav-badge" id="badgeUpgrades">16</span>
+          </button>
+          <button class="nav-btn" data-view="local">
+            <span>本地通宵 24 本书库</span>
+            <span class="nav-badge" id="badgeLocal">0/24</span>
+          </button>
+        </nav>
+      </div>
+
+      <div class="rail-footer">
+        <div class="live-pill">
+          <span class="live-dot" id="liveDot"></span>
+          <span id="livePillText">本地引擎同步中...</span>
+        </div>
+        <div>已吃透：<strong id="masteredCount">0</strong> / 40 本</div>
+        <div style="margin-top:4px;word-break:break-all;font-size:11px;">目录：/Users/ovo/Desktop/ANT/cognitive-books-20261204</div>
+      </div>
+    </aside>
+
+    <div class="main-wrap">
+      <header class="topbar">
+        <button class="mobile-menu-btn" id="mobileMenuBtn" type="button">书目</button>
+        <div class="search-box">
+          <input
+            type="search"
+            id="globalSearch"
+            class="search-input"
+            placeholder="全局搜索书名、论点、例子（如：定价、保时捷、护城河、谈判）..."
+            autocomplete="off"
+          />
+          <span class="search-kbd">⌘K</span>
+        </div>
+        <div class="topbar-controls">
+          <button class="ctrl-btn" id="fontToggleBtn" type="button">字号：标准</button>
+          <button class="ctrl-btn" id="refreshLocalBtn" type="button">刷新本地进度</button>
+        </div>
+      </header>
+
+      <main class="content-canvas" id="mainCanvas">
+        <div id="searchOverlay" class="search-results-box" hidden></div>
+        <div id="viewContainer"></div>
+      </main>
+    </div>
+  </div>
+
+  <script src="./data/cloud_books.js"></script>
+  <script src="./data/local_books.js"></script>
+  <script src="./data/audio_manifest.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

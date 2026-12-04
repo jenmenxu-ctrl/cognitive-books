@@ -1,0 +1,12 @@
+voices/
+audio_cache/
+logs/
+scripts/
+*.py
+*.sh
+cloud_books/
+local_books/
+ALL_16_CLOUD_BOOKS.md
+.DS_Store
+__pycache__/
+*.tmp*
